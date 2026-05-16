@@ -1,0 +1,23 @@
+.DS_Store
+
+# Xcode / generated project output
+*.xcodeproj
+*.xcworkspace
+*.xcuserdata
+DerivedData/
+BuildProducts*/
+build/
+
+# Local packaged builds and archives
+Builds/
+*.app
+*.zip
+*.dmg
+*.pkg
+
+# Local submission and device-management artifacts
+AppStoreSubmission/
+Profiles/
+
+# Keep third-party installers out of the public repo unless licensing is confirmed.
+MacMedic/Resources/Tools/*.pkg
